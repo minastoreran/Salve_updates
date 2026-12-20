@@ -1,6 +1,6 @@
 {
-  "version": "4.9.3.5",
-  "url": "https://github.com/minastoreran/Salve_updates/releases/download/v4.9.3.5/Salve.v4.9.3.5.exe",
-  "sha256": "sha256:c16ba9cbb4590e008001890220c81cb7d04956abe75c37d24e1a0618b7b6753e",
+  "version": "4.9.3.6",
+  "url": "https://github.com/minastoreran/Salve_updates/releases/download/v4.9.3.6/Salve.v4.9.3.6.exe",
+  "sha256": "sha256:255ba4047080ee17c4cd7a498cc10e6d66f370350a1104f27b6466d761ca7c91",
   "notes": "Bug fixes and performance improvements"
 }
