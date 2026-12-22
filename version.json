@@ -1,6 +1,7 @@
 {
-  "version": "4.9.3.11",
-  "url": "https://github.com/minastoreran/Salve_updates/releases/download/v4.9.3.11/Salve.v4.9.3.11.exe",
-  "sha256": "2224bb9a1bcd8d3f4c08296f5a592646b2c7df2709c73f2914b3e81d20fbdaf3",
-  "notes": "Bug fixes and performance improvements"
+  "version": "4.9.3.15",
+  "url": "https://github.com/minastoreran/Salve_updates/releases/download/v4.9.3.15/Salve.v4.9.3.15.exe",
+  "sha256": "89273b34cea017f66837c088525648ef839c41a21331ba96e8190daf39a7d5ca",
+  "notes": "Bug fixes and performance improvements",
+  "sig": "bNowLLrilV1Rhfbt4hw7INaRKk9tnikFQzerWFXQDdqY9nnSBEK7Kgy-RVQVhKVC4FTWVAZozVW1Ut7D6ZMHlo4oJLNZhvujk06O4wpLxA3BbrgpUmXoAf5VHZdiCA91sWVjjP9rKeYclEIN41C4x9L3-G0HnwCKYy6s3M4thSSr7o0BhKZeJ0c4ehYlF7KfqEuH5OwO5EQBjvYDmLv9p3UA5-T5JzX92phuAaeJQfbAfM_hTliQyfmRVej7q58OeRN8ZuHNrj8vuqHrit-pt-4mVQWP9YG9O904axtsYvE-2X8pNV390NRDRPpP2Gcj1c8L3G8y51tbdWZoOdZhMg"
 }
